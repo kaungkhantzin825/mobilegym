@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1055132352309",
+    "project_id": "mychart-86ca4",
+    "storage_bucket": "mychart-86ca4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1055132352309:android:1e93d3d6f4459cabf8d67c",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3Egq_7IDpEg8KQiVvPO_W_nxWbJEgH0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1055132352309:android:365004cbe2d85f43f8d67c",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3Egq_7IDpEg8KQiVvPO_W_nxWbJEgH0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
